@@ -1,6 +1,6 @@
 Welcome to the BalloonRC wiki!
 ## Design Session
-[Design Whiteboard](https://github.com/5BDL/BalloonRC/blob/master/JotNot_11-09-2019%20(3).pdf)
+[Design Whiteboard v1](https://github.com/5BDL/BalloonRC/blob/master/JotNot_11-09-2019%20(3).pdf)
 
 [Helium Chart](https://github.com/5BDL/BalloonRC/blob/master/HeliumWeightChart.pdf)
 
