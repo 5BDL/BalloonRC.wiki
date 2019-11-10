@@ -16,3 +16,11 @@ https://learn.adafruit.com/circuspython-jump-through-hoops-with-bluetooth-le/cir
 
 IR Remote
 https://www.hackster.io/BlitzCityDIY/circuit-python-ir-remote-for-apple-tv-e97ea0
+
+## Reference
+https://learn.adafruit.com/adafruit-circuit-playground-express/pinouts
+
+## NOTES & LEARNINGS
+* Helium quality in off the shelf tanks are of lower quality (i.e. helium/air ratio) which negates some of the charts & tables for lift capacity of balloons.
+* Circuit Playground Express - A1 to A7 pins are dual purpose analog & digital.  You will have to use the reference above to explicitly assign above (A3 vs D10)
+* IR bulb setting 1.5V drop voltage 220 Ohm resistance.  Short Leg to ground, Long Leg to 220 > digital port
