@@ -14,11 +14,19 @@ https://circuitpython.readthedocs.io/projects/circuitplayground/en/latest/_modul
 https://www.instructables.com/id/Nano-Air-Swimmer/
 https://learn.adafruit.com/circuspython-jump-through-hoops-with-bluetooth-le/circuitpython-code
 
+#Joystick
+https://www.focusattack.com/5-pin-wiring-harness/
+https://cdn2.bigcommerce.com/server500/d90a4/products/601/images/5120/q4raf_wiring__33503.1413851084.1280.1280.jpg?c=2
+5-wire
+* Ground
+* Each Switch
+
 IR Remote
 https://www.hackster.io/BlitzCityDIY/circuit-python-ir-remote-for-apple-tv-e97ea0
 
 ## Reference
 https://learn.adafruit.com/adafruit-circuit-playground-express/pinouts
+https://www.focusattack.com/5-pin-wiring-harness/
 
 ## NOTES & LEARNINGS
 * Helium quality in off the shelf tanks are of lower quality (i.e. helium/air ratio) which negates some of the charts & tables for lift capacity of balloons.
