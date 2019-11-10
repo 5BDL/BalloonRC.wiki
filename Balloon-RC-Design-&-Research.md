@@ -13,3 +13,6 @@ https://github.com/adafruit/Adafruit_CircuitPython_BLE/releases/tag/2.0.1-alpha.
 https://circuitpython.readthedocs.io/projects/circuitplayground/en/latest/_modules/adafruit_circuitplayground/express.html
 https://www.instructables.com/id/Nano-Air-Swimmer/
 https://learn.adafruit.com/circuspython-jump-through-hoops-with-bluetooth-le/circuitpython-code
+
+IR Remote
+https://www.hackster.io/BlitzCityDIY/circuit-python-ir-remote-for-apple-tv-e97ea0
