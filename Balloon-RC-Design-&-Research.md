@@ -18,8 +18,7 @@ https://learn.adafruit.com/circuspython-jump-through-hoops-with-bluetooth-le/cir
 https://www.focusattack.com/5-pin-wiring-harness/
 https://cdn2.bigcommerce.com/server500/d90a4/products/601/images/5120/q4raf_wiring__33503.1413851084.1280.1280.jpg?c=2
 
-5-wire
-* Ground
+5-wire* Ground
 * Each Switch
 
 Joystick switches need to be debounced.  
@@ -37,3 +36,5 @@ https://www.focusattack.com/5-pin-wiring-harness/
 * Helium quality in off the shelf tanks are of lower quality (i.e. helium/air ratio) which negates some of the charts & tables for lift capacity of balloons.
 * Circuit Playground Express - A1 to A7 pins are dual purpose analog & digital.  You will have to use the reference above to explicitly assign above (A3 vs D10)
 * IR bulb setting 1.5V drop voltage 220 Ohm resistance.  Short Leg to ground, Long Leg to 220 > digital port
+* Joystick 5-wire configuration is facing input out ground is on the first on left
+* DigitalIO Pull is UP & need to check for NOT value
