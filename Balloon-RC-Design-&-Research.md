@@ -17,9 +17,14 @@ https://learn.adafruit.com/circuspython-jump-through-hoops-with-bluetooth-le/cir
 ### Joystick
 https://www.focusattack.com/5-pin-wiring-harness/
 https://cdn2.bigcommerce.com/server500/d90a4/products/601/images/5120/q4raf_wiring__33503.1413851084.1280.1280.jpg?c=2
+
 5-wire
 * Ground
 * Each Switch
+
+Joystick switches need to be debounced.  
+https://learn.adafruit.com/debouncer-library-python-circuitpython-buttons-sensors/basic-debouncing
+
 
 IR Remote
 https://www.hackster.io/BlitzCityDIY/circuit-python-ir-remote-for-apple-tv-e97ea0
