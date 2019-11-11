@@ -6,8 +6,8 @@ Welcome to the BalloonRC wiki!
 [Helium Chart](https://github.com/5BDL/BalloonRC/blob/master/HeliumWeightChart.pdf)
 
 ## Next Steps
-11/9: Assembled solution is 41g - which is far from what can be lifted by the balloon test.  18" balloon test only carried 7g.  Will need review balloon & helium options.
-11/10: Built smaller solution @ 12-13g which was supported by 18" balloon.  Line of sight & stability is a challenge.  Forward motion needs larger, slower action.
+* 11/9: Assembled solution is 41g - which is far from what can be lifted by the balloon test.  18" balloon test only carried 7g.  Will need review balloon & helium options.
+* 11/10: Built smaller solution @ 12-13g which was supported by 18" balloon.  Line of sight & stability is a challenge.  Forward motion needs larger, slower action.
 
 ## Research
 https://learn.adafruit.com/bluefruit-le-connect
