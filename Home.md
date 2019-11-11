@@ -1,6 +1,5 @@
 Welcome to the BalloonRC wiki!
 
-Welcome to the BalloonRC wiki!
 ## Design Session
 [Design Whiteboard v1](https://github.com/5BDL/BalloonRC/blob/master/JotNot_11-09-2019%20(3).pdf)
 
