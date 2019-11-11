@@ -38,3 +38,4 @@ https://www.focusattack.com/5-pin-wiring-harness/
 * IR bulb setting 1.5V drop voltage 220 Ohm resistance.  Short Leg to ground, Long Leg to 220 > digital port
 * Joystick 5-wire configuration is facing input out ground is on the first on left
 * DigitalIO Pull is UP & need to check for NOT value
+* IR Line of Sight & distance is a challenge
